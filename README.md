@@ -26,3 +26,5 @@ mvn spring-boot:run
 | POST | /api/appointments | створити запис |
 
 Автор: Мелимук Назарій, група 42-ПЗ.
+
+Репозиторій: https://github.com/nazarmelumuk31/lezo-barberspace
