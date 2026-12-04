@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEZO Barbershop — барбершоп у Львові</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container header__inner">
+        <a href="#" class="logo">LEZO</a>
+        <nav class="nav">
+            <a href="#services">Послуги</a>
+            <a href="#barbers">Барбери</a>
+            <a href="#admin">Ціни</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+        <a href="#booking" class="btn">Записатись</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero__grid">
+            <div>
+                <p class="eyebrow">Барбершоп у Львові</p>
+                <h1><span>Гостро.</span><span class="accent">Точно.</span><span>По-чоловічому.</span></h1>
+                <p class="hero__text">Стрижки, борода та королівське гоління. Обери майстра і запишись онлайн за 30 секунд.</p>
+                <div class="hero__actions">
+                    <a href="#booking" class="btn">Записатись онлайн</a>
+                    <a href="#services" class="btn btn--ghost">Послуги і ціни</a>
+                </div>
+            </div>
+            <div class="hero__art" aria-hidden="true">
+                <div class="hero__circle"></div>
+                <div class="hero__ring"></div>
+                <div class="hero__bar"></div>
+                <div class="hero__price">стрижка від 550 грн</div>
+            </div>
+        </div>
+        <div class="stats">
+            <div><strong>4.9 ★</strong><span>рейтинг Google</span></div>
+            <div><strong>30 сек</strong><span>онлайн-запис</span></div>
+            <div><strong>3</strong><span>майстри</span></div>
+            <div><strong>10:00–21:00</strong><span>щодня</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="benefits">
+    <div class="container benefits__grid">
+        <div><strong>01</strong><h4>Запис за 30 секунд</h4><p>Без дзвінків, 24/7 з телефону</p></div>
+        <div><strong>02</strong><h4>Прозорі ціни</h4><p>Одна ціна на послугу, без доплат</p></div>
+        <div><strong>03</strong><h4>Майстри з портфоліо</h4><p>Дивись роботи до запису</p></div>
+        <div><strong>04</strong><h4>Нагадування</h4><p>SMS за день до візиту</p></div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <div class="container">
+        <div class="section__head">
+            <div>
+                <p class="eyebrow">Що ми робимо</p>
+                <h2 class="title">Послуги</h2>
+            </div>
+            <div class="toolbar">
+                <div class="chips" id="categoryFilter">
+                    <button class="chip chip--active" data-category="ALL">Усі</button>
+                    <button class="chip" data-category="HAIRCUT">Стрижки</button>
+                    <button class="chip" data-category="BEARD">Борода</button>
+                    <button class="chip" data-category="CARE">Догляд</button>
+                    <button class="chip" data-category="COMBO">Комплекс</button>
+                </div>
+                <select id="sortSelect" class="select" aria-label="Сортування">
+                    <option value="default">За замовчуванням</option>
+                    <option value="priceAsc">Ціна: від дешевших</option>
+                    <option value="priceDesc">Ціна: від дорожчих</option>
+                    <option value="rating">За рейтингом</option>
+                </select>
+            </div>
+        </div>
+        <div class="gallery" id="gallery">
+            <p class="muted">Завантаження послуг…</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="barbers" style="padding-top: 0">
+    <div class="container">
+        <p class="eyebrow">Команда</p>
+        <h2 class="title" style="margin-bottom: 50px">Наші барбери</h2>
+        <div class="barbers">
+            <article class="barber">
+                <img src="img/barber-andrii.jpg" alt="Барбер Андрій">
+                <h4>Андрій</h4>
+                <p>Топ-барбер · fade, текстури</p>
+                <p>8 років досвіду</p>
+                <button class="link" onclick="bookBarber('Андрій Коваль')">Записатись до майстра →</button>
+            </article>
+            <article class="barber">
+                <img src="img/barber-maksym.jpg" alt="Барбер Максим">
+                <h4>Максим</h4>
+                <p>Барбер · класика і борода</p>
+                <p>5 років досвіду</p>
+                <button class="link" onclick="bookBarber('Максим Левицький')">Записатись до майстра →</button>
+            </article>
+            <article class="barber">
+                <img src="img/barber-oleh.jpg" alt="Барбер Олег">
+                <h4>Олег</h4>
+                <p>Барбер · дитячі стрижки</p>
+                <p>4 роки досвіду</p>
+                <button class="link" onclick="bookBarber('Олег Данилюк')">Записатись до майстра →</button>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="booking-band" id="booking">
+    <div class="container booking">
+        <div>
+            <p class="eyebrow">Онлайн-запис</p>
+            <h2 class="title">Запишись<br>за 30 секунд</h2>
+            <p class="muted">Обери послугу, майстра і час. Нагадування прийде за день.</p>
+        </div>
+        <form class="form" id="bookingForm">
+            <div class="form__row">
+                <label>Ваше ім'я<input name="clientName" required placeholder="Андрій"></label>
+                <label>Телефон<input name="phone" required type="tel" placeholder="+380671234567"></label>
+            </div>
+            <label>Послуга<select name="serviceId" id="bookingService" required></select></label>
+            <label>Барбер
+                <select name="barberName" id="bookingBarber">
+                    <option>Будь-який майстер</option>
+                    <option>Андрій Коваль</option>
+                    <option>Максим Левицький</option>
+                    <option>Олег Данилюк</option>
+                </select>
+            </label>
+            <label>Дата і час<input name="startTime" type="datetime-local" step="900" required></label>
+            <button class="btn" type="submit">Підтвердити запис</button>
+            <p class="form__message" id="bookingMessage"></p>
+        </form>
+    </div>
+</section>
+
+<section class="section" id="admin">
+    <div class="container">
+        <p class="eyebrow">Для адміністратора</p>
+        <h2 class="title">Керування послугами</h2>
+        <div class="admin">
+            <form class="form card" id="serviceForm">
+                <h3 id="serviceFormTitle">Нова послуга</h3>
+                <input type="hidden" name="id">
+                <label>Назва<input name="name" required placeholder="Дитяча стрижка"></label>
+                <div class="form__row">
+                    <label>Категорія
+                        <select name="category">
+                            <option value="HAIRCUT">Стрижка</option>
+                            <option value="BEARD">Борода</option>
+                            <option value="CARE">Догляд</option>
+                            <option value="COMBO">Комплекс</option>
+                        </select>
+                    </label>
+                    <label>Тривалість, хв<input name="durationMin" type="number" min="5" step="5" required value="60"></label>
+                </div>
+                <div class="form__row">
+                    <label>Ціна, грн<input name="price" type="number" min="1" step="0.01" required placeholder="500"></label>
+                    <label>Рейтинг<input name="rating" type="number" min="0" max="5" step="0.1" value="5.0"></label>
+                </div>
+                <label>Опис<textarea name="description" rows="3" placeholder="Що входить у послугу"></textarea></label>
+                <label>Фото (URL)<input name="imageUrl" placeholder="img/haircut.jpg"></label>
+                <div class="form__actions">
+                    <button class="btn btn--small" type="submit">Зберегти</button>
+                    <button class="btn btn--small btn--ghost" type="button" id="cancelEdit" hidden>Скасувати</button>
+                </div>
+                <p class="form__message" id="serviceMessage"></p>
+            </form>
+            <div class="card table-card">
+                <h3>Усі послуги</h3>
+                <table class="table">
+                    <thead><tr><th>ID</th><th>Назва</th><th>Категорія</th><th>Хв</th><th>Ціна</th><th></th></tr></thead>
+                    <tbody id="servicesTable"></tbody>
+                </table>
+                <h3 class="mt">Записи клієнтів</h3>
+                <table class="table">
+                    <thead><tr><th>Дата і час</th><th>Клієнт</th><th>Телефон</th><th>Послуга</th><th>Барбер</th></tr></thead>
+                    <tbody id="appointmentsTable"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contacts" style="padding-top: 0">
+    <div class="container">
+        <p class="eyebrow">Де нас знайти</p>
+        <h2 class="title" style="margin-bottom: 50px">Контакти</h2>
+        <div class="contacts">
+            <div class="map">МАПА</div>
+            <dl>
+                <div><dt>Адреса</dt><dd>вул. Шевченка, 10, Львів</dd></div>
+                <div><dt>Графік</dt><dd>Пн–Нд: 10:00–21:00</dd></div>
+                <div><dt>Телефон</dt><dd>+38 (099) 605 61 34</dd></div>
+                <a href="#booking" class="btn">Записатись онлайн</a>
+            </dl>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer__grid">
+            <div><span class="logo">LEZO</span><span class="muted">Гостро. Точно. По-чоловічому.</span></div>
+            <div><span>вул. Шевченка, 10, Львів</span><span>Пн–Нд: 10:00–21:00</span><span>+38 (099) 605 61 34</span></div>
+            <div><a href="#services">Послуги</a><a href="#barbers">Барбери</a><a href="#admin">Ціни</a><a href="#contacts">Контакти</a></div>
+            <div><span>Instagram</span><span>Telegram</span><span>Facebook</span></div>
+        </div>
+        <p class="footer__copy">© 2026 LEZO Barbershop</p>
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
